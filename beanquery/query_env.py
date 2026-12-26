@@ -401,7 +401,11 @@ def entry_meta(context, key):
 # Stub kept only for function type checking and for generating documentation.
 @function([str], object)
 def any_meta(context, key):
-    """Get metadata from the posting or its parent transaction if not present."""
+    """Get metadata from the posting or its parent transaction if not present.
+
+    Use single quotes for a literal key, e.g. any_meta('location').
+    A double-quoted name that matches a column is a column reference.
+    """
     raise NotImplementedError
 
 
